@@ -43,6 +43,16 @@
     bredde, utenfor tekstspalta. Resten av sida holder seg på 34rem,
     altså rundt 68 tegn.
 
+    **Sida er bare oppslaget.** Her sto en bolk «Om oppslaget» med to
+    avsnitt om hva LawAi er og hvem som uttaler seg, og en
+    «Tilbake»-lenke i toppfeltet. Begge er ute på Idas beskjed 2.
+    desember. Oppslaget forklarer seg selv, og ordmerket til venstre
+    fører hjem – en egen «Tilbake» ved siden av er den samme lenka to
+    ganger.
+
+    Stilreglene for `nav`, `section`, `h2`, `ul` og `li` gikk med. De
+    sto igjen uten noe å style, og de er lette å tro at betyr noe.
+
     **Merkinga står i selve oppslaget.** Ordet ANNONSØRINNHOLD er satt
     øverst på siden av redaksjonen, og det er med vilje ikke retusjert
     bort: en annonse som ser ut som redaksjonelt stoff er en annen sak
@@ -116,10 +126,6 @@
       letter-spacing: -0.01em;
       text-decoration: none;
     }
-    nav { display: flex; gap: 28px; font-size: 14px; }
-    nav a { color: var(--muted); text-decoration: none; }
-    nav a:hover { color: var(--ink); }
-
     /* Måltallet er lesbarhet, ikke sidebredden: rundt 68 tegn.
        Oppslaget står utenfor og tar hele bredda. */
     main > *:not(figure) { max-width: 34rem; }
@@ -187,27 +193,8 @@
       max-width: 34rem;
     }
 
-    section { margin-bottom: 34px; }
-
-    h2 {
-      font-size: 19px;
-      font-weight: 500;
-      letter-spacing: -0.015em;
-      margin: 0 0 12px;
-    }
-
     p { margin: 0 0 14px; }
     p:last-child { margin-bottom: 0; }
-
-    ul { margin: 0 0 14px; padding-left: 20px; }
-    li { margin-bottom: 8px; }
-    li:last-child { margin-bottom: 0; }
-
-    section a {
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      text-decoration-thickness: 1px;
-    }
 
     .kontakt {
       border-top: 1px solid var(--rule);
@@ -241,9 +228,6 @@
   <div class="site">
     <header>
       <a href="/" class="brand">Klara Design</a>
-      <nav aria-label="Primær">
-        <a href="/">Tilbake</a>
-      </nav>
     </header>
 
     <main id="main">
@@ -270,17 +254,6 @@
         </a>
         <figcaption>Oppslaget slik det sto på trykk. Trykk for PDF.</figcaption>
       </figure>
-
-      <section>
-        <h2>Om oppslaget</h2>
-        <p>LawAi er en norsk KI-tjeneste for arbeidsrett, personvern og
-        compliance. Oppslaget lar kundene fortelle selv hva tjenesten
-        gjør i en vanlig arbeidsdag: Arbeidstilsynet om et pilotsamarbeid,
-        Lindum og Olav Thon Gruppen om HR-hverdagen, Giske kommune om å ha
-        sparringspartner når ressursene er knappe.</p>
-        <p>Teksten er merket annonsørinnhold av redaksjonen, og merkinga
-        står i oppslaget over.</p>
-      </section>
 
       <div class="kontakt">
         <p><strong>Klara Design</strong><br>
